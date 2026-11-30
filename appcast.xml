@@ -4,13 +4,29 @@
         <title>Zag</title>
         <link>https://github.com/kindlyops/zag-releases/releases</link>
         <item>
+            <title>0.38.1</title>
+            <pubDate>Mon, 30 Nov 2026 10:28:05 -0500</pubDate>
+            <link>https://github.com/kindlyops/zag-releases/releases</link>
+            <sparkle:version>78</sparkle:version>
+            <sparkle:shortVersionString>0.38.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.1/Zag-0.38.1.zip" length="15360658" type="application/octet-stream" sparkle:edSignature="IN100K6u+gmXaV+fDhQu14AA5hA/RKAVHKu1Lhs13etNiXIAU+IagnU8QwOaA6P5gbTY2xB30tBXKlQuHWm9CA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.1/Zag78-75.delta" sparkle:deltaFrom="75" length="1786954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="72lxVCG3QxFuadbQDoLpXzhmmpy5wj7WCbqbl3/UqIs8arv6TyXTIBDiaaGasTT31BS6SEXH3Dj+qynQPn1FCQ=="/>
+                <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.1/Zag78-67.delta" sparkle:deltaFrom="67" length="1831902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1YoN3BUJXBW4QGrn55K85PPmY+1sGMVpepu7MAFQu++EMJ5W4a2lSR0EJryCF6cAQPCMHUZ+xzMldTFEoWnfBQ=="/>
+                <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.1/Zag78-66.delta" sparkle:deltaFrom="66" length="1962826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lCYBUpazBlwMim9ki+VLiIx7fuZoQGWpweLE/SLv9C7FPTaiG++sqbNsJOhKvD7cZUbIP56jpgjOVYCT0WykBA=="/>
+                <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.1/Zag78-64.delta" sparkle:deltaFrom="64" length="1970438" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JtxxgGMXlGDLkPh7O+ekCIetGAH3XYBYGgCChpkKl2wnlPk+tS6R6EZvOiSeGqU1rlOh9V/2D/F8Zp8tTnxACw=="/>
+                <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.1/Zag78-63.delta" sparkle:deltaFrom="63" length="1992926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TegUhcSmBmKxuvfBJlIYMlZit6TVfX3ET+B7neeHNBVW+qxTV8lnMKI8GkedjiHor6I+USPJa6FGinb1rMdpAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.38.0</title>
             <pubDate>Wed, 25 Nov 2026 20:50:09 -0500</pubDate>
             <link>https://github.com/kindlyops/zag-releases/releases</link>
             <sparkle:version>75</sparkle:version>
             <sparkle:shortVersionString>0.38.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.0/Zag-0.38.0.zip" length="15287145" type="application/octet-stream" sparkle:edSignature="m/T9UlsI/M6SzVgReQiX48gi+Cq2lUm8aLz3Ofj8XUon+V1J1EatAwM+RBIPdmRZR7ZHcCzSpqpnyjLJDGCCDw=="/>
+            <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.1/Zag-0.38.0.zip" length="15287145" type="application/octet-stream" sparkle:edSignature="m/T9UlsI/M6SzVgReQiX48gi+Cq2lUm8aLz3Ofj8XUon+V1J1EatAwM+RBIPdmRZR7ZHcCzSpqpnyjLJDGCCDw=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.0/Zag75-67.delta" sparkle:deltaFrom="67" length="506946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TpRq9AKwjGzLiGmiVMSuH6UwStINsrxK6djFGZhxB+NLKVB4J55ialJ859QmVzCNfbPBtM7EBwgdb+DvXAnuAQ=="/>
                 <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.0/Zag75-66.delta" sparkle:deltaFrom="66" length="700598" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zGj0PL05W5ISjOBqh3SRjTMxJXt/vQC+upVwsSz50liNtOU60vhGXK4V9XrCbBn5ydGZI8ju+eEp5tofxn/0Aw=="/>
@@ -26,29 +42,13 @@
             <sparkle:version>67</sparkle:version>
             <sparkle:shortVersionString>0.37.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.0/Zag-0.37.0.zip" length="15271074" type="application/octet-stream" sparkle:edSignature="ci6Or3G/+BLj8QRR8TobmmhEIMEWbnqa0v1JQjFv2o6iSUP9fsNY3LfF8mawqJffljdaoqeJVtHXp6ZZm5K4Dw=="/>
+            <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.1/Zag-0.37.0.zip" length="15271074" type="application/octet-stream" sparkle:edSignature="ci6Or3G/+BLj8QRR8TobmmhEIMEWbnqa0v1JQjFv2o6iSUP9fsNY3LfF8mawqJffljdaoqeJVtHXp6ZZm5K4Dw=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.37.0/Zag67-66.delta" sparkle:deltaFrom="66" length="651342" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zkIcHPLXRs8EPCFpVS9qNRD+lNiRnyYNj9fv2BrpU6bj9GiC0xBKjNPWf0JuZcidwg94ygnw83I/l8dHwQ1+Ag=="/>
                 <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.37.0/Zag67-64.delta" sparkle:deltaFrom="64" length="667546" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uyfv39VHwIdsAg0H1dC5v5EDRt1xwtY+dMtm1F+6Hy2sMEmkXmJp01hUAuJEXV4hMz9iF2xX4XwUKYoHtMW8Bw=="/>
                 <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.37.0/Zag67-63.delta" sparkle:deltaFrom="63" length="690010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9iQ8jxT5O1WS1L4ZoL0weV6VI0VvTmXr8MaiWvhEXkdsaMWAH49yFEM/NU8PNvqbzvGivZhbOwu5Cl+VXrkNBw=="/>
                 <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.37.0/Zag67-62.delta" sparkle:deltaFrom="62" length="788346" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qPDwiX+zceO/CN4THSkLd8fqUEPiQuNsl4otDYMdhhsf2dQ9u96vsHRJc6R7314KrZZqCEvFYAfUuPCxZUtdAg=="/>
                 <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.37.0/Zag67-61.delta" sparkle:deltaFrom="61" length="1034526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aqASSc+8XHntNk4PrtCYWfSUKRdsTGw6PIpo9NPW375p1H/DXv9ZSMCGLk9MrEpGY6KoecV15RSsa6SkEzbKAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.36.0</title>
-            <pubDate>Sat, 07 Nov 2026 16:48:31 -0500</pubDate>
-            <link>https://github.com/kindlyops/zag-releases/releases</link>
-            <sparkle:version>66</sparkle:version>
-            <sparkle:shortVersionString>0.36.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.38.0/Zag-0.36.0.zip" length="15234795" type="application/octet-stream" sparkle:edSignature="4r6sDwfLFfxragz7hr9sUzeHUPpmane4re6G2FjMWIQxQ294puxmb/ioGAFsNEJmIF9YPoM6opW6wjo/UaHNBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.36.0/Zag66-64.delta" sparkle:deltaFrom="64" length="312970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="I5s9oj5qg9/Llq00qfvo0RdYs8sffVO7uVuM/KCysgk0YFQ8G4PY8hGWav1WUFpdBYbpzn9cHxe+Js36cjFJCw=="/>
-                <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.36.0/Zag66-63.delta" sparkle:deltaFrom="63" length="401046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="E0Qe1C/YL+Y14MNgAyEjzIwcmYt7RoPV5c90Pn6u58NPuucsPUVF+cYYA3oaVlsbm1FTY/FxGtxStuLfDUiwBw=="/>
-                <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.36.0/Zag66-62.delta" sparkle:deltaFrom="62" length="652194" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GB7vX9oxG0SOW3w9ueaTJAHQtncY/HA6ettqIGN8oEEGHmu8srrKbVZCYaZEXC5ZuLfGeK9BkliD5zgJWIIrCg=="/>
-                <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.36.0/Zag66-61.delta" sparkle:deltaFrom="61" length="990526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="txjJ9Fe/XSd46fiUekEby2tMveMzcck7MepJuMxy9++lqNJXOYYRgutY6TlM87gyCUcKJxlySEIYxzCnlhkXBg=="/>
-                <enclosure url="https://github.com/kindlyops/zag-releases/releases/download/v0.36.0/Zag66-60.delta" sparkle:deltaFrom="60" length="1010894" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Q0kUKvq6Qabr8eWHI3iwv+F++ifP15HP7UYNlg20lwgl4iirp//z8zlzL9MyAqaC7Kem4h0yNr5ZATFmnQqcCQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
